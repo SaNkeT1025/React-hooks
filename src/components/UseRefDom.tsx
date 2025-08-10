@@ -1,4 +1,4 @@
-import React, { useRef } from 'react'
+import { useRef } from 'react'
 
 const UseRefDom = () => {
   const inputRef1 = useRef<HTMLInputElement>(null);
